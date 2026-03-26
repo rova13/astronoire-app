@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Couleur du club injectée dynamiquement via le layout */
+  --club-color: #B5F23D;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100 font-dm;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bebas Neue', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-bebas {
+    font-family: 'Bebas Neue', sans-serif;
+  }
+
+  .font-dm {
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .text-club {
+    color: var(--club-color);
+  }
+
+  .bg-club {
+    background-color: var(--club-color);
+  }
+
+  .border-club {
+    border-color: var(--club-color);
+  }
+
+  .ring-club {
+    --tw-ring-color: var(--club-color);
+  }
+}
