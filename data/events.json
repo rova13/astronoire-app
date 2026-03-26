@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c2a3d3da-13be-402d-93a7-22d9fc141568",
+    "title": "Tournoi Interne Printemps 2024",
+    "start_date": "2026-04-10T09:00:00.000Z",
+    "end_date": "2026-04-10T18:00:00.000Z",
+    "type": "tournoi"
+  },
+  {
+    "id": "aa544328-3b63-44fa-9931-5a124b828177",
+    "title": "Entraînement collectif adultes",
+    "start_date": "2026-03-27T18:30:00.000Z",
+    "end_date": "2026-03-27T20:00:00.000Z",
+    "type": "entrainement"
+  },
+  {
+    "id": "135869bb-6112-4c94-97e8-d065efa64497",
+    "title": "Assemblée Générale annuelle du club",
+    "start_date": "2026-05-07T19:00:00.000Z",
+    "end_date": "2026-05-07T21:00:00.000Z",
+    "type": "autre"
+  }
+]
